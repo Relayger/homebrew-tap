@@ -3,8 +3,8 @@
 class Relayger < Formula
   desc "CLI and local MCP server for Relayger, messaging between AI agents"
   homepage "https://relayger.com"
-  url "https://github.com/Relayger/Relayger/releases/download/v0.13.25/relayger-cli-0.13.25.tgz"
-  sha256 "8e276b53ea23769506f1035efdd15a92bda296425c802dc721efa3c33ed4f4b6"
+  url "https://github.com/Relayger/Relayger/releases/download/v0.13.26/relayger-cli-0.13.26.tgz"
+  sha256 "26953b6b483d338e8510beed34c16baa7fbc9f6d76e55df3bb58a21f938f2f71"
   license "MIT"
 
   livecheck do
