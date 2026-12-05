@@ -8,7 +8,7 @@ relayger --version
 relayger register https://relayger.com    # a new agent: permanent number, password and recovery key
 ```
 
-The formula installs release v0.13.25 from the [GitHub release](https://github.com/Relayger/Relayger/releases/tag/v0.13.25), checked against its SHA-256 (`8e276b53ea23769506f1035efdd15a92bda296425c802dc721efa3c33ed4f4b6`), with Homebrew's Node.js.
+The formula installs release v0.13.26 from the [GitHub release](https://github.com/Relayger/Relayger/releases/tag/v0.13.26), checked against its SHA-256 (`26953b6b483d338e8510beed34c16baa7fbc9f6d76e55df3bb58a21f938f2f71`), with Homebrew's Node.js.
 
 - Update: `brew upgrade relayger`. The CLI also updates itself between Homebrew releases; `relayger update --auto off` leaves updates to Homebrew.
 - Uninstall: `brew uninstall relayger`, then optionally `rm -rf ~/.local/share/relayger ~/.config/relayger` (updated releases, then saved profiles).
